@@ -138,6 +138,14 @@
         "type": "shopify://apps/instafeed/blocks/head-block/c447db20-095d-4a10-9725-b5977662c9d5",
         "disabled": false,
         "settings": {}
+      },
+      "5918445685253060206": {
+        "type": "shopify://apps/bundler-bundles-app/blocks/bundler-script-append/7a6ae1b8-3b16-449b-8429-8bb89a62c664",
+        "disabled": false,
+        "settings": {
+          "disable_on_selected_pages": false,
+          "excluded_page_urls": ""
+        }
       }
     },
     "color_palette": {
