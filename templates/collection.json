@@ -16,7 +16,7 @@
           "type": "text",
           "name": "Title",
           "settings": {
-            "text": "<p>PLAYFUL EVERYDAY ESSENTIALS</p>",
+            "text": "<p><strong>PLAYFUL EVERYDAY BASICS</strong></p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
