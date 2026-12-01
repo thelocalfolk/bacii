@@ -14,6 +14,21 @@
     "header_announcements_9jGBFp": {
       "type": "header-announcements",
       "blocks": {
+        "announcement_KPXcef": {
+          "type": "_announcement",
+          "name": "t:names.announcement",
+          "settings": {
+            "text": "$9 FLAT RATE SHIPPING | FREE OVER $120",
+            "link": "",
+            "font": "var(--font-body--family)",
+            "font_size": "",
+            "weight": "600",
+            "letter_spacing": "normal",
+            "case": "none",
+            "text_color": "#FCF5EF"
+          },
+          "blocks": {}
+        },
         "announcement_AwGRbj": {
           "type": "_announcement",
           "name": "t:names.announcement",
@@ -45,6 +60,7 @@
         }
       },
       "block_order": [
+        "announcement_KPXcef",
         "announcement_AwGRbj",
         "announcement_BxgCk9"
       ],
