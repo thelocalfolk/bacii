@@ -68,7 +68,7 @@
           "type": "text",
           "name": "Description",
           "settings": {
-            "text": "<p>Mix & match any two pieces of apparel to enjoy $15 off. Discount automatically applied at checkout.</p>",
+            "text": "<p>Mix & match any two tees, shorts or dresses and enjoy $15 off. Discount automatically applied at checkout.</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "left",
