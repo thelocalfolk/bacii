@@ -189,6 +189,7 @@
             "text_pxy6E4": {
               "type": "text",
               "name": "t:names.text",
+              "disabled": true,
               "settings": {
                 "text": "<p><strong>SHORT & SWEET — ANY 2 FOR $75&nbsp;</strong></p><p>Mix, match & save $15. Automatically applied at checkout.</p>",
                 "width": "fit-content",
