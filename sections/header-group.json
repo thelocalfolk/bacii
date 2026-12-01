@@ -21,7 +21,7 @@
             "text": "<strong>LITTLE FITS. BIG SAVINGS. MIX, MATCH & SAVE $15. Discount applied at checkout!&nbsp;</strong>",
             "link": "",
             "font": "var(--font-body--family)",
-            "font_size": "1rem",
+            "font_size": "",
             "weight": "",
             "letter_spacing": "normal",
             "case": "none",
@@ -32,7 +32,7 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "<strong>JOIN THE CLUB FOR 15% OFF YOUR FIRST ORDER | $9 SHIPPING</strong>",
+            "text": "<strong>JOIN THE CLUB FOR 15% OFF YOUR FIRST ORDER&nbsp;</strong>",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "",
