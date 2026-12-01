@@ -68,7 +68,7 @@
           "type": "text",
           "name": "Description",
           "settings": {
-            "text": "<p>Mix and match your favourites. Discount automatically applied at checkout.</p>",
+            "text": "{{ closest.collection.description }}",
             "width": "100%",
             "max_width": "normal",
             "alignment": "left",
