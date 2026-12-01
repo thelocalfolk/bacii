@@ -14,11 +14,26 @@
     "header_announcements_9jGBFp": {
       "type": "header-announcements",
       "blocks": {
+        "announcement_AwGRbj": {
+          "type": "_announcement",
+          "name": "t:names.announcement",
+          "settings": {
+            "text": "<strong>LITTLE FITS. BIG SAVINGS. MIX, MATCH & SAVE $15.</strong>",
+            "link": "",
+            "font": "var(--font-subheading--family)",
+            "font_size": "0.75rem",
+            "weight": "",
+            "letter_spacing": "normal",
+            "case": "none",
+            "text_color": ""
+          },
+          "blocks": {}
+        },
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
             "text": "<strong>JOIN THE CLUB FOR 15% OFF YOUR FIRST ORDER | $9 SHIPPING</strong>",
-            "link": "https://bear--roo-co-pry-ltd.myklpages.com/l/VPNMMP",
+            "link": "",
             "font": "var(--font-body--family)",
             "font_size": "",
             "weight": "400",
@@ -30,11 +45,12 @@
         }
       },
       "block_order": [
+        "announcement_AwGRbj",
         "announcement_BxgCk9"
       ],
       "name": "t:names.announcement_bar",
       "settings": {
-        "speed": 5,
+        "speed": 3,
         "section_width": "full-width",
         "background_color": "{{ settings.color_palette.color2 }}",
         "divider_width": 0,
