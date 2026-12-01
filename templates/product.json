@@ -239,7 +239,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>Any 2 pairs of shorts for $75</strong></p>",
+                "text": "<p><strong>{{ closest.product.metafields.custom.bundle_offer.value }}</strong></p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
