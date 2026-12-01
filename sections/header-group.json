@@ -18,14 +18,14 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "<strong>LITTLE FITS. BIG SAVINGS. MIX, MATCH & SAVE $15.</strong>",
+            "text": "<strong>LITTLE FITS. BIG SAVINGS. MIX, MATCH & SAVE $15. Discount applied at checkout!&nbsp;</strong>",
             "link": "",
-            "font": "var(--font-subheading--family)",
-            "font_size": "0.75rem",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
             "weight": "",
             "letter_spacing": "normal",
             "case": "none",
-            "text_color": ""
+            "text_color": "#FCF5EF"
           },
           "blocks": {}
         },
