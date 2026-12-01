@@ -235,11 +235,11 @@
               },
               "blocks": {}
             },
-            "text_MRPTRC": {
+            "text_YtQ8yU": {
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>{{ closest.product.metafields.custom.bundle_offer.value }}</p>",
+                "text": "<p><strong>Any 2 pairs of shorts for $75</strong></p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1074,7 +1074,7 @@
             "text_L3fcjR",
             "text_pxy6E4",
             "price_main",
-            "text_MRPTRC",
+            "text_YtQ8yU",
             "afterpay_on_site_messaging_payments_messaging_fQ4k8B",
             "variant_picker_TeA4bW",
             "buy_buttons_eYQEYi",
