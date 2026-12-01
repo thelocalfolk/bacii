@@ -68,7 +68,7 @@
           "type": "text",
           "name": "Description",
           "settings": {
-            "text": "{{ closest.collection.description }}",
+            "text": "<p>Mix and match any two clothing pieces and enjoy $15 off. Discount automatically applied at checkout.</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "left",
